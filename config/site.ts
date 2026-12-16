@@ -120,7 +120,7 @@ export const siteConfig: SiteConfig = {
 
   /* ---------------------------------------------------------- */
   theme: {
-    preset: "terracotta",
+    preset: "forest",
     overrides: {},
   },
 

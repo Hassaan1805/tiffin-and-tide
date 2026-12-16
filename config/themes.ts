@@ -31,6 +31,27 @@ export const themePresets: Record<ThemePreset, ThemeTokens> = {
     border: "#E2D5C3",
     inputBorder: "#8F7D6B",
   },
+  /**
+   * D. Forest & Sand: olive, deep teal and a roaster's orange on warm sand.
+   * Measured: text 10.35:1, muted 5.46:1, white on olive 7.53:1,
+   * olive on sand 6.02:1, orange on teal 4.83:1.
+   */
+  forest: {
+    ...shared,
+    bg: "#EDE5D6",
+    surface: "#F8F3EA",
+    surface2: "#E2D8C4",
+    inverse: "#193C3E",
+    onInverse: "#EDE5D6",
+    text: "#173638",
+    muted: "#4D5E5C",
+    primary: "#4A5A2B",
+    primaryHover: "#3A4721",
+    onPrimary: "#FFFFFF",
+    accent: "#E09443",
+    border: "#D6CAB4",
+    inputBorder: "#7C826F",
+  },
   /** B. Fresh Minimal, for clean specialty-coffee bars. */
   minimal: {
     ...shared,

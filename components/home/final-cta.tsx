@@ -16,7 +16,7 @@ export function FinalCta() {
   return (
     <section data-tone="inverse" aria-labelledby="final-cta-title" className="relative isolate overflow-hidden bg-inverse text-on-inverse">
       <Photo image={finalCta.image} alt="" sizes="100vw" className="absolute inset-0 -z-10" />
-      <div className="absolute inset-0 -z-10 bg-[rgb(23_18_15/0.72)]" aria-hidden />
+      <div className="absolute inset-0 -z-10 bg-inverse/80" aria-hidden />
       <Container className="flex flex-col items-center gap-6 py-24 text-center md:py-32">
         <h2 id="final-cta-title" className="max-w-[16ch] text-h1">
           {renderEmphasis(t(finalCta.title))}

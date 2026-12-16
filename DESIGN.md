@@ -63,6 +63,10 @@ Version 1.0, Stage 1. This is the design source of truth. Every component reads 
 
 **Why A:** it reads as Mumbai rather than generic Scandi or Pacific Northwest: terracotta Mangalore tiles, kulhad clay, filter-coffee brown, turmeric. It flatters food photos (warm tones make bread, coffee, and eggs look appetising), and it is the most distinct from both references. B suits clean specialty-coffee bars. C suits evening and cocktail cafes. All three ship as presets in config, and a client picks one or overrides individual hex values.
 
+### 2a-bis. Live palette: D. Forest & Sand (added after launch)
+Tiffin & Tide now uses the `forest` preset, inspired by an olive, teal and orange roastery palette: sand `#EDE5D6` background, deep teal `#173638` text and `#193C3E` dark bands, olive `#4A5A2B` buttons, and orange `#E09443` for badges, stars and eyebrows on dark bands.
+Measured: text 10.35:1 · muted 5.46:1 · white on olive 7.53:1 · olive on sand 6.02:1 · orange on teal 4.83:1 · teal on orange 4.83:1 · input border 3.6:1. Orange on sand is 2.21:1, so, like turmeric, it's never used as text on light backgrounds. Terracotta stays available as a preset.
+
 ### 2b. Contrast checks (WCAG 2.1, measured; palette A)
 | Pair | Ratio | Result |
 |---|---|---|
@@ -139,7 +143,7 @@ colors: {
   whatsapp: "rgb(var(--whatsapp) / <alpha-value>)",
 }
 ```
-`config/site.ts` → `theme: { preset: "terracotta" | "minimal" | "moody", overrides?: Partial<Tokens> }`. The root layout writes the variables into a `<style>` tag on the server, so there is no flash and no layout shift.
+`config/site.ts` → `theme: { preset: "terracotta" | "forest" | "minimal" | "moody", overrides?: Partial<Tokens> }`. The root layout writes the variables into a `<style>` tag on the server, so there is no flash and no layout shift.
 
 ---
 

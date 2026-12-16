@@ -61,7 +61,7 @@ Without the Resend keys, bookings still go through: they're printed in **Vercel 
 1. **Duplicate the repo** (GitHub → *Use this template*, or copy the folder into a new repo).
 2. **`config/site.ts`**: work top to bottom. Every line marked `// REPLACE` must change. Key parts:
    - `brand`: name, tagline, logo (`{ type: "text" }` or `{ type: "image", src: "/images/logo.svg", … }`)
-   - `theme.preset`: `"terracotta"` · `"minimal"` · `"moody"`, and optional single-colour `overrides` (check contrast if you change colours; see DESIGN.md §2)
+   - `theme.preset`: `"terracotta"` · `"forest"` · `"minimal"` · `"moody"`, and optional single-colour `overrides` (check contrast if you change colours; see DESIGN.md §2)
    - `contact`: phone (`+91…`), WhatsApp (digits only, `91…`), address, geo, map links, **FSSAI number**
    - `hours.weekly` (`close` earlier than `open` means after midnight), plus `hours.special` for holidays
    - `home`, `pages`, `about`: all the copy

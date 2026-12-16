@@ -48,7 +48,7 @@ export interface BrandConfig {
   foundedYear?: number;
 }
 
-export type ThemePreset = "terracotta" | "minimal" | "moody";
+export type ThemePreset = "terracotta" | "forest" | "minimal" | "moody";
 
 /** All colours are hex strings ("#A84B23"). */
 export interface ThemeTokens {
