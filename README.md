@@ -1,7 +1,7 @@
-# Cafe Website Template
+# Tiffin & Tide
 
-A premium, config-driven website for independent cafes: Next.js 16, TypeScript, Tailwind CSS 4.
-Every business detail lives in **two files**, so a new client takes hours, not days.
+Website for *Tiffin & Tide*, an all-day brunch and specialty coffee cafe in Bandra West, Mumbai: Next.js 16, TypeScript, Tailwind CSS 4.
+It's config-driven: every business detail lives in **two files**, so it can be rebranded for another cafe in hours, not days.
 
 - **`config/site.ts`**: name, story, theme, contact, hours, photos, reviews, events, reservations, WhatsApp ordering, FAQs, SEO, legal
 - **`data/menu.ts`**: categories, items, prices (₹), veg/non-veg/egg, tags, sizes, extras, availability

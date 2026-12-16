@@ -1,4 +1,4 @@
-# DESIGN.md: Cafe Website Template
+# DESIGN.md: Tiffin & Tide
 
 Version 1.0, Stage 1. This is the design source of truth. Every component reads its tokens from `config/site.ts` → CSS variables → Tailwind. Nothing is hard-coded.
 
